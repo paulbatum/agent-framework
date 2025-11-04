@@ -50,6 +50,7 @@ builder.Services.Configure<AgentGatewayOptions>(options =>
 
 builder.AddKeyedAzureBlobServiceClient("state");
 builder.AddKeyedAzureTableServiceClient("reminders");
+builder.AddKeyedAzureTableServiceClient("clustering");
 
 builder.AddServiceDefaults();
 
