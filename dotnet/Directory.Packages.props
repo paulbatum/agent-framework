@@ -15,6 +15,7 @@
     <PackageVersion Include="Aspire.Azure.Data.Tables" Version="$(AspireAppHostSdkVersion)" />
     <PackageVersion Include="Aspire.Azure.Storage.Blobs" Version="$(AspireAppHostSdkVersion)" />
     <PackageVersion Include="Aspire.Hosting.AppHost" Version="$(AspireAppHostSdkVersion)" />
+    <PackageVersion Include="Aspire.Hosting.Azure.AppContainers" Version="$(AspireAppHostSdkVersion)" />
     <PackageVersion Include="Aspire.Hosting.Azure.CognitiveServices" Version="$(AspireAppHostSdkVersion)" />
     <PackageVersion Include="Aspire.Hosting.Azure.Storage" Version="$(AspireAppHostSdkVersion)" />
     <PackageVersion Include="Aspire.Hosting.Orleans" Version="$(AspireAppHostSdkVersion)" />
