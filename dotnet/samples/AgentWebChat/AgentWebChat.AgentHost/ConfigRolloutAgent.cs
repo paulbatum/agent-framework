@@ -65,7 +65,7 @@ public class ConfigRolloutAgent : DurableAgent
         while (!done)
         {
             var updates = new List<AgentRunResponseUpdate>();
-            await foreach (var update in this._chatClient.GetStreamingResponseAsync(messages, chatClientOptions, cancellationToken))
+            await foreach (var update in this._chatClient.GetStreamingResponseAsync(internalThread, chatClientOptions, cancellationToken))
             {
                 var agentUpdate = new AgentRunResponseUpdate(update);
                 updates.Add(agentUpdate);
