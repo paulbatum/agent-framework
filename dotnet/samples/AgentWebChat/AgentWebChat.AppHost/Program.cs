@@ -52,7 +52,7 @@ var gateway = builder.AddProject<Projects.AgentGateway>("gateway")
     .WithReference(chatModel);
 
 var agentHost = builder.AddProject<Projects.AgentWebChat_AgentHost>("agenthost")
-    .WithEnvironment("Worker__GatewayBaseAddress", gateway.GetEndpoint("http")!)
+    .WithEnvironment("Worker__GatewayBaseAddress", gateway.GetEndpoint("https")!)
     .WithReference(chatModel);
 
 // Web front-end depends on gateway (not agent host directly anymore)
